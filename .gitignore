@@ -1,0 +1,21 @@
+# Dependencies
+/node_modules/
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

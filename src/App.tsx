@@ -1,5 +1,3 @@
-"use client";
-
 import { useCallback, useEffect, useState } from "react";
 import { sectionIds } from "@/lib/data";
 import { strings } from "@/lib/i18n";
@@ -18,7 +16,7 @@ import { Certificates } from "@/sections/Certificates";
 import { Community } from "@/sections/Community";
 import { Contact } from "@/sections/Contact";
 
-export default function HomePage() {
+export default function App() {
   const [lang, setLang] = useState<Lang>("en");
   const [active, setActive] = useState("home");
   const [railRevealed, setRailRevealed] = useState(false);

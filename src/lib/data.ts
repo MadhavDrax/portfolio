@@ -120,10 +120,12 @@ export const aboutCards: AboutCardData[] = [
 ];
 
 export const aboutBio: string[] = [
-  "I am a Flutter developer with nearly two years of experience building and shipping Android and iOS applications using Flutter, Dart, FlutterFlow, GetX and Firebase.",
-  "I work across the full product lifecycle, from responsive UI and reusable components to REST API integration, real-time communication, Firebase services and push notifications.",
-  "My recent work includes AI-powered features using OpenAI, dynamic price estimation, automated image validation and real-time chat for production applications.",
-  "I also handle debugging, performance optimization, API testing and Play Store and App Store releases while collaborating closely with product, design and backend teams.",
+  "I am Madhav Ojha, a Junior Software Engineer specializing in Flutter application development with nearly two years of hands-on experience building cross-platform products for Android and iOS.",
+  "I develop responsive, reusable and maintainable interfaces using Flutter, Dart and FlutterFlow, with a focus on clean application structure, smooth interactions and consistent design across mobile and web platforms.",
+  "My work covers the complete product lifecycle, including user experience implementation, state management, REST API integration, Firebase Authentication, Cloud Firestore, push notifications and real-time communication.",
+  "I have contributed to production platforms for venue and bottle management, property maintenance, cleaning services and Punjabi digital content, working across customer, contractor, administrator and staff experiences.",
+  "I also integrate AI-powered capabilities such as dynamic pricing, media verification, image processing and intelligent workflows, using OpenAI-compatible services and structured backend APIs.",
+  "Beyond development, I test features, diagnose production issues, optimize performance, inspect API responses and support Play Store and App Store release processes while collaborating with designers, backend developers and product stakeholders.",
 ];
 
 export type Skill = {
@@ -133,25 +135,25 @@ export type Skill = {
 };
 
 export const skills: Skill[] = [
-  { name: "Flutter", asset: "/assets/skills/flutter.svg" },
-  { name: "Dart", asset: "/assets/skills/dart.svg" },
-  { name: "FlutterFlow", asset: "/assets/skills/flutterflow.webp" },
-  { name: "Firebase", asset: "/assets/skills/firebase.svg" },
-  { name: "REST APIs", asset: "/assets/skills/api.svg" },
-  { name: "Node.js", asset: "/assets/skills/nodejs.svg" },
-  { name: "MongoDB", asset: "/assets/skills/mongodb.svg" },
-  { name: "Git", asset: "/assets/skills/git.svg" },
-  { name: "GitHub", asset: "/assets/skills/github.svg", tint: "#E6EDF3" },
-  { name: "Android", asset: "/assets/skills/android.svg" },
-  { name: "VS Code", asset: "/assets/skills/vscode.svg" },
-  { name: "OpenAI API", asset: "/assets/socials/openai.svg", tint: "#A78BFA" },
-  { name: "Postman", asset: "/assets/skills/postman.svg" },
-  { name: "Codex", asset: "/assets/socials/openai.svg", tint: "#F5F5F5" },
-  { name: "Claude", asset: "/assets/skills/anthropic.svg" },
-  { name: "ChatGPT", asset: "/assets/socials/openai.svg", tint: "#74AA9C" },
-  { name: "Antigravity", asset: "/assets/skills/antigravity.png" },
-  { name: "Cursor", asset: "/assets/skills/cursor.svg", tint: "#F5F5F5" },
-  { name: "OpenCode", asset: "/assets/skills/opencode.svg", tint: "#F5F5F5" },
+  { name: "Flutter", asset: "./assets/skills/flutter.svg" },
+  { name: "Dart", asset: "./assets/skills/dart.svg" },
+  { name: "FlutterFlow", asset: "./assets/skills/flutterflow.webp" },
+  { name: "Firebase", asset: "./assets/skills/firebase.svg" },
+  { name: "REST APIs", asset: "./assets/skills/api.svg" },
+  { name: "Node.js", asset: "./assets/skills/nodejs.svg" },
+  { name: "MongoDB", asset: "./assets/skills/mongodb.svg" },
+  { name: "Git", asset: "./assets/skills/git.svg" },
+  { name: "GitHub", asset: "./assets/skills/github.svg", tint: "#E6EDF3" },
+  { name: "Android", asset: "./assets/skills/android.svg" },
+  { name: "VS Code", asset: "./assets/skills/vscode.svg" },
+  { name: "OpenAI API", asset: "./assets/socials/openai.svg", tint: "#A78BFA" },
+  { name: "Postman", asset: "./assets/skills/postman.svg" },
+  { name: "Codex", asset: "./assets/socials/openai.svg", tint: "#F5F5F5" },
+  { name: "Claude", asset: "./assets/skills/claude.webp" },
+  { name: "ChatGPT", asset: "./assets/socials/openai.svg", tint: "#74AA9C" },
+  { name: "Antigravity", asset: "./assets/skills/antigravity.png" },
+  { name: "Cursor", asset: "./assets/skills/cursor.svg", tint: "#F5F5F5" },
+  { name: "OpenCode", asset: "./assets/skills/opencode.svg", tint: "#F5F5F5" },
 ];
 
 export type ExperienceData = {
@@ -192,17 +194,6 @@ export const experiences: ExperienceData[] = [
       "Used HTML, CSS, JavaScript and Bootstrap to create mobile-friendly layouts.",
     ],
   },
-  {
-    role: "Cyber Security Intern",
-    company: "Cisco",
-    type: "Virtual Internship",
-    period: "Jul 2023 - Aug 2023",
-    duration: "2 months",
-    location: "Remote",
-    bullets: [
-      "Used Cisco Packet Tracer to build a networking layer blueprint for my college.",
-    ],
-  },
 ];
 
 export type ProjectData = {
@@ -238,14 +229,14 @@ export const projects: ProjectData[] = [
       "Venue and user management",
       "Real-time operational logs and analytics",
     ],
-    cover: "/assets/bottlesup/bottlesupbanner.png",
+    cover: "./assets/bottlesup/bottlesupbanner.png",
     gallery: [
-      "/assets/bottlesup/bottlesupbanner.png",
-      "/assets/bottlesup/dashboardadmin.png",
-      "/assets/bottlesup/bottlesupmobile.jpg",
-      "/assets/bottlesup/mybottlesmobile.jpg",
-      "/assets/bottlesup/dashboardstaffmobile.jpg",
-      "/assets/bottlesup/logsadmin.png",
+      "./assets/bottlesup/bottlesupbanner.png",
+      "./assets/bottlesup/dashboardadmin.png",
+      "./assets/bottlesup/bottlesupmobile.jpg",
+      "./assets/bottlesup/mybottlesmobile.jpg",
+      "./assets/bottlesup/dashboardstaffmobile.jpg",
+      "./assets/bottlesup/logsadmin.png",
     ],
     galleryLabels: [
       "Project overview banner",
@@ -274,14 +265,14 @@ export const projects: ProjectData[] = [
       "Before-and-after photo and video documentation",
       "Digital cleaning checklists and verification",
     ],
-    cover: "/assets/icleango/icleangobanner.png",
+    cover: "./assets/icleango/icleangobanner.png",
     gallery: [
-      "/assets/icleango/icleangobanner.png",
-      "/assets/icleango/icleangocontractorbanner.png",
-      "/assets/icleango/icleangoadmindashboard.png",
-      "/assets/icleango/icgcommandcenteradmin.png",
-      "/assets/icleango/icgcontractor.png",
-      "/assets/icleango/icgagencycenter.png",
+      "./assets/icleango/icleangobanner.png",
+      "./assets/icleango/icleangocontractorbanner.png",
+      "./assets/icleango/icleangoadmindashboard.png",
+      "./assets/icleango/icgcommandcenteradmin.png",
+      "./assets/icleango/icgcontractor.png",
+      "./assets/icleango/icgagencycenter.png",
     ],
     galleryLabels: [
       "Customer app banner",
@@ -309,14 +300,14 @@ export const projects: ProjectData[] = [
       "Real-time notifications and updates",
       "Owner, tenant and technician coordination",
     ],
-    cover: "/assets/mabani/mabanimendbanner.png",
+    cover: "./assets/mabani/mabanimendbanner.png",
     gallery: [
-      "/assets/mabani/mabanimendbanner.png",
-      "/assets/mabani/dashboardweb.png",
-      "/assets/mabani/Screenshot 2026-01-03 130336.png",
-      "/assets/mabani/Screenshot 2026-01-05 114946.png",
-      "/assets/mabani/Screenshot 2026-01-08 110218.png",
-      "/assets/mabani/Screenshot 2026-02-04 152724.png",
+      "./assets/mabani/mabanimendbanner.png",
+      "./assets/mabani/dashboardweb.png",
+      "./assets/mabani/Screenshot 2026-01-03 130336.png",
+      "./assets/mabani/Screenshot 2026-01-05 114946.png",
+      "./assets/mabani/Screenshot 2026-01-08 110218.png",
+      "./assets/mabani/Screenshot 2026-02-04 152724.png",
     ],
     galleryLabels: [
       "Project overview banner",
@@ -344,14 +335,14 @@ export const projects: ProjectData[] = [
       "Digital eBooks for children and adults",
       "Offline audiobook downloads and listening",
     ],
-    cover: "/assets/vfm/virsafmbanner.png",
+    cover: "./assets/vfm/virsafmbanner.png",
     gallery: [
-      "/assets/vfm/virsafmbanner.png",
-      "/assets/vfm/vfmapplinks.png",
-      "/assets/vfm/IMG_20261211_121526.jpg",
-      "/assets/vfm/IMG_20261211_121550.jpg",
-      "/assets/vfm/IMG_20261211_121617.jpg",
-      "/assets/vfm/IMG_20261211_121651.jpg",
+      "./assets/vfm/virsafmbanner.png",
+      "./assets/vfm/vfmapplinks.png",
+      "./assets/vfm/IMG_20261211_121526.jpg",
+      "./assets/vfm/IMG_20261211_121550.jpg",
+      "./assets/vfm/IMG_20261211_121617.jpg",
+      "./assets/vfm/IMG_20261211_121651.jpg",
     ],
     galleryLabels: [
       "Project overview banner",
@@ -369,12 +360,12 @@ export const projects: ProjectData[] = [
     tags: ["FlutterFlow", "Node.js", "Socket.io", "AI"],
     description:
       "A real-time AI chatbot for instant messaging, developed with FlutterFlow and Node.js. Selected as a BuildFest'25 Grand Finalist.",
-    cover: "/assets/bottlesup/dashboardmobile.jpg",
+    cover: "./assets/bottlesup/dashboardmobile.jpg",
     gallery: [
-      "/assets/bottlesup/dashboardmobile.jpg",
-      "/assets/bottlesup/mybottlesmobile.jpg",
-      "/assets/bottlesup/mybottlesusagemobile.jpg",
-      "/assets/bottlesup/profilemobile.jpg",
+      "./assets/bottlesup/dashboardmobile.jpg",
+      "./assets/bottlesup/mybottlesmobile.jpg",
+      "./assets/bottlesup/mybottlesusagemobile.jpg",
+      "./assets/bottlesup/profilemobile.jpg",
     ],
   },
   {
@@ -383,12 +374,12 @@ export const projects: ProjectData[] = [
     tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     description:
       "A responsive website for a flag donation initiative with API-driven features and a mobile-friendly interface.",
-    cover: "/assets/bottlesup/bottelsadmin.png",
+    cover: "./assets/bottlesup/bottelsadmin.png",
     gallery: [
-      "/assets/bottlesup/bottelsadmin.png",
-      "/assets/bottlesup/dashboardadmin.png",
-      "/assets/bottlesup/logsadmin.png",
-      "/assets/bottlesup/venuesadmin.png",
+      "./assets/bottlesup/bottelsadmin.png",
+      "./assets/bottlesup/dashboardadmin.png",
+      "./assets/bottlesup/logsadmin.png",
+      "./assets/bottlesup/venuesadmin.png",
     ],
   },
   {
@@ -397,12 +388,12 @@ export const projects: ProjectData[] = [
     tags: ["HTML", "CSS", "JavaScript", "Responsive UI"],
     description:
       "A responsive business website optimized across desktop and mobile devices, with testing and debugging for reliable functionality.",
-    cover: "/assets/bottlesup/logsadmin.png",
+    cover: "./assets/bottlesup/logsadmin.png",
     gallery: [
-      "/assets/bottlesup/logsadmin.png",
-      "/assets/bottlesup/dashboardadmin.png",
-      "/assets/bottlesup/notificationadmin.png",
-      "/assets/bottlesup/staffprofileweb.png",
+      "./assets/bottlesup/logsadmin.png",
+      "./assets/bottlesup/dashboardadmin.png",
+      "./assets/bottlesup/notificationadmin.png",
+      "./assets/bottlesup/staffprofileweb.png",
     ],
   },
 ];
@@ -420,33 +411,26 @@ export const certificates: CertificateData[] = [
     title: "Flutter & Dart: The Complete Guide",
     date: "September 4, 2026",
     course: "Udemy",
-    image: "/assets/certificates/flutter-certificate-preview.jpg",
-    pdf: "/assets/certificates/FlutterCertificate.pdf",
+    image: "./assets/certificates/flutter-certificate-preview.jpg",
+    pdf: "./assets/certificates/FlutterCertificate.pdf",
   },
   {
     title: "FlutterFlow Enterprise Expert 2025",
     date: "August 7, 2025",
     course: "FlutterFlow",
-    image: "/assets/certificates/flutterflowexpertcertificate.jpg",
+    image: "./assets/certificates/flutterflowexpertcertificate.jpg",
   },
   {
     title: "Blockchain-Powered Secure Federated Learning",
     date: "November 23-24, 2023",
     course: "IEEE-sponsored ICAICCIT 2023 research paper",
-    image: "/assets/certificates/researchpaper.jpg",
-  },
-  {
-    title: "Cisco Virtual Internship Program - Cyber Security",
-    date: "2023",
-    course: "Cisco Networking Academy · AICTE",
-    image: "/assets/certificates/cisco-certificate-preview.jpg",
-    pdf: "/assets/certificates/ciscocertificate.pdf",
+    image: "./assets/certificates/researchpaper.jpg",
   },
   {
     title: "Building Netflix Clone using React",
     date: "November 19, 2022",
     course: "LetsUpgrade",
-    image: "/assets/certificates/netflixcloneprojectcertificate.jpg",
+    image: "./assets/certificates/netflixcloneprojectcertificate.jpg",
   },
 ];
 
@@ -464,9 +448,9 @@ export const community: CommunityData[] = [
     description:
       "Shortlisted to represent Trynocode at the grand final, where I presented Health Buddy with our CTO, Manish Jamwal, to the FlutterFlow and Google teams.",
     images: [
-      "/assets/events/buildfest2.jpg",
-      "/assets/events/buildfestgift.jpg",
-      "/assets/events/buildfestmain.jpg",
+      "./assets/events/buildfest2.jpg",
+      "./assets/events/buildfestgift.jpg",
+      "./assets/events/buildfestmain.jpg",
     ],
   },
   {
@@ -475,9 +459,9 @@ export const community: CommunityData[] = [
     description:
       "Represented Trynocode as part of the judging and coordination team. Joined students as they explored AI, shared ideas and built solutions, supporting the collaboration between Trynocode and KIET.",
     images: [
-      "/assets/events/promptathonjudging.jpg",
-      "/assets/events/promptathondiscussion.jpg",
-      "/assets/events/promptathonmine.jpg",
+      "./assets/events/promptathonjudging.jpg",
+      "./assets/events/promptathondiscussion.jpg",
+      "./assets/events/promptathonmine.jpg",
     ],
   },
 ];
@@ -498,12 +482,12 @@ export const socials: Social[] = [
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/madhav-ojha-373926212/",
-    asset: "/assets/socials/linkedin.svg",
+    asset: "./assets/socials/linkedin.svg",
   },
   {
     label: "GitHub",
     href: "https://github.com/MadhavDrax",
-    asset: "/assets/socials/github.svg",
+    asset: "./assets/socials/github.svg",
   },
   {
     label: "LeetCode",
@@ -512,4 +496,4 @@ export const socials: Social[] = [
   },
 ];
 
-export const cvUrl = "/assets/cv.pdf";
+export const cvUrl = "./assets/cv.pdf";

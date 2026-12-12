@@ -130,7 +130,7 @@ export function NavBar({
             </span>
             <img
               className="nav-avatar"
-              src="/assets/myimages/IMG_20250704_101450.jpg"
+              src="./assets/myimages/IMG_20250704_101450.jpg"
               alt=""
               width={46}
               height={46}

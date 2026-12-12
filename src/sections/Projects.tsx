@@ -117,16 +117,6 @@ export function Projects({ t }: { t: Strings }) {
               <Icon name="laptop" size={19} />
               <span>{t.workProjects}</span>
             </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={!work}
-              className={`filter-btn ${!work ? "is-active" : ""}`}
-              onClick={() => setWork(false)}
-            >
-              <Icon name="grid" size={19} />
-              <span>{t.personalProjects}</span>
-            </button>
           </div>
 
           <div

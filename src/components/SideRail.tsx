@@ -64,7 +64,7 @@ export function SideRail({ revealed, t }: SideRailProps) {
           title="Tarot Card Fortune Telling"
         >
           <img
-            src="/assets/carpet.jpg"
+            src="./assets/carpet.jpg"
             alt=""
             width={86}
             height={132}
@@ -80,7 +80,7 @@ export function SideRail({ revealed, t }: SideRailProps) {
           title={playing ? t.pauseMusic : t.playMusic}
         >
           <img
-            src="/assets/play_music.jpg"
+            src="./assets/play_music.jpg"
             alt=""
             width={86}
             height={138}
@@ -101,7 +101,7 @@ export function SideRail({ revealed, t }: SideRailProps) {
         </button>
         <audio
           ref={audioRef}
-          src="/assets/music/lofi-study.mp3"
+          src="./assets/music/lofi-study.mp3"
           loop
           preload="none"
         />

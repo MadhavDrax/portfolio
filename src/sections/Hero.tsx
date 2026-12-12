@@ -4,7 +4,6 @@ import { Icon } from "@/components/Icon";
 import { SocialRow } from "@/components/SocialRow";
 import { TypingHeadline } from "@/components/TypingHeadline";
 import { ProfilePortrait } from "@/components/ProfilePortrait";
-import ElectricBorder from "@/components/ElectricBorder";
 
 type HeroProps = {
   t: Strings;
@@ -33,17 +32,7 @@ export function Hero({ t, onBrowse }: HeroProps) {
 
           <div className="hero-visual">
             <div className="avatar-ring">
-              <ElectricBorder
-                color="#7df9ff"
-                speed={1}
-                chaos={0.5}
-                spread={0.6}
-                strands={3}
-                thickness={1.5}
-                borderRadius="50%"
-              >
-                <ProfilePortrait name={person.name} />
-              </ElectricBorder>
+              <ProfilePortrait name={person.name} />
             </div>
           </div>
         </div>

@@ -7,11 +7,11 @@ export function ProfilePortrait({ name }: { name: string }) {
   const [reduceMotion, setReduceMotion] = useState(false);
   const portraits = [
     {
-      src: "/assets/myimages/IMG_20250704_101450.jpg",
+      src: "./assets/myimages/IMG_20250704_101450.jpg",
       alt: `${name} at his desk`,
     },
     {
-      src: "/assets/myimages/IMG_20261127_221549.jpg",
+      src: "./assets/myimages/IMG_20261127_221549.jpg",
       alt: `${name} at an event`,
     },
   ];

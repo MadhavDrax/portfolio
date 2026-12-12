@@ -116,7 +116,7 @@ export function CustomCursor() {
     >
       <div ref={tomRef} className="cursor-tom cursor-follow">
         <img
-          src="/assets/icons/tom.png"
+          src="./assets/icons/tom.png"
           alt=""
           width={64}
           height={64}
@@ -125,7 +125,7 @@ export function CustomCursor() {
       </div>
       <div ref={jerryRef} className="cursor-jerry cursor-follow">
         <img
-          src="/assets/icons/jerry.png"
+          src="./assets/icons/jerry.png"
           alt=""
           width={48}
           height={48}
@@ -135,9 +135,9 @@ export function CustomCursor() {
       <div ref={cloudRef} className="cursor-cloud">
         {cloudLoaded ? (
           <picture>
-            <source srcSet="/assets/icons/fight.webp" type="image/webp" />
+            <source srcSet="./assets/icons/fight.webp" type="image/webp" />
             <img
-              src="/assets/icons/fight.gif"
+              src="./assets/icons/fight.gif"
               alt=""
               width={92}
               height={52}

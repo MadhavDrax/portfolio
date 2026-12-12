@@ -1,3 +1,51 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-ExtraBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Black.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
 :root {
   --bg: #2d2e32;
   --bg-dark: #25262a;
@@ -37,7 +85,7 @@ body {
   color: var(--text);
   font-family: var(--font-poppins), "Poppins", system-ui, -apple-system,
     "Segoe UI", sans-serif;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.5;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -663,10 +711,42 @@ button {
   width: 330px;
   max-width: 78vw;
   aspect-ratio: 1;
-  padding: 14px;
-  border: 8px solid var(--avatar-ring);
   border-radius: 50%;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  isolation: isolate;
+}
+
+.avatar-ring::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -64px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(46, 204, 113, 0.48) 0%,
+    rgba(46, 204, 113, 0.3) 34%,
+    rgba(46, 204, 113, 0.12) 58%,
+    transparent 74%
+  );
+  filter: blur(22px);
+  animation: portrait-green-glow 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.avatar-ring::after {
+  content: none;
+}
+
+@keyframes portrait-green-glow {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
 }
 
 .electric-border {
@@ -737,7 +817,7 @@ button {
     transform: none;
   }
 
-  .electric-border-svg circle {
+  .avatar-ring::before {
     animation: none;
   }
 
@@ -824,7 +904,7 @@ button {
 
 .about-card h3 {
   margin: 0;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--accent);
 }
@@ -837,7 +917,7 @@ button {
 
 .about-card p {
   margin: 10px 0 0;
-  font-size: 14.5px;
+  font-size: 15.5px;
   line-height: 1.55;
   color: var(--text-soft);
 }
@@ -869,7 +949,7 @@ button {
 
 .about-bio p {
   margin: 0 0 14px;
-  font-size: 14.5px;
+  font-size: 16px;
   line-height: 1.8;
   color: var(--text-soft);
 }

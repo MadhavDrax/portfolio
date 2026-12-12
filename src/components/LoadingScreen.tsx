@@ -35,8 +35,8 @@ export function LoadingScreen() {
       aria-hidden="true"
     >
       <picture>
-        <source srcSet="/assets/loading.webp" type="image/webp" />
-        <img src="/assets/loading.gif" alt="" width={120} height={120} />
+        <source srcSet="./assets/loading.webp" type="image/webp" />
+        <img src="./assets/loading.gif" alt="" width={120} height={120} />
       </picture>
     </div>
   );

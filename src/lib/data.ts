@@ -496,4 +496,4 @@ export const socials: Social[] = [
   },
 ];
 
-export const cvUrl = "./assets/cv.pdf";
+export const cvUrl = "./assets/MadhavCVFlutterMain.pdf";

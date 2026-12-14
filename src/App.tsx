@@ -1,12 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { sectionIds } from "@/lib/data";
 import { strings } from "@/lib/i18n";
-import type { Lang } from "@/lib/i18n";
 import { CustomCursor } from "@/components/CustomCursor";
 import { Footer } from "@/components/Footer";
 import { LoadingScreen } from "@/components/LoadingScreen";
 import { NavBar } from "@/components/NavBar";
-import { SideRail } from "@/components/SideRail";
 import { Hero } from "@/sections/Hero";
 import { About } from "@/sections/About";
 import { Skills } from "@/sections/Skills";
@@ -17,16 +15,13 @@ import { Community } from "@/sections/Community";
 import { Contact } from "@/sections/Contact";
 
 export default function App() {
-  const [lang, setLang] = useState<Lang>("en");
   const [active, setActive] = useState("home");
-  const [railRevealed, setRailRevealed] = useState(false);
-  const t = strings[lang];
+  const t = strings.en;
 
   useEffect(() => {
     let frame = 0;
 
     const update = () => {
-      setRailRevealed(window.scrollY > 650);
       let current = "home";
       for (const id of sectionIds) {
         const element = document.getElementById(id);
@@ -64,22 +59,15 @@ export default function App() {
     onNavigate("projects");
   }, [onNavigate]);
 
-  const toggleLang = useCallback(() => {
-    setLang((value) => (value === "en" ? "vi" : "en"));
-  }, []);
-
   return (
     <>
       <LoadingScreen />
       <CustomCursor />
       <NavBar
         t={t}
-        lang={lang}
         active={active}
         onNavigate={onNavigate}
-        onToggleLang={toggleLang}
       />
-      <SideRail t={t} revealed={railRevealed} />
 
       <main>
         <Hero t={t} onBrowse={onBrowse} />

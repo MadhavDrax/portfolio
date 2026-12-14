@@ -2,15 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { cvUrl, navItems, person } from "@/lib/data";
-import type { Lang, Strings } from "@/lib/i18n";
+import type { Strings } from "@/lib/i18n";
 import { Icon } from "./Icon";
 
 type NavBarProps = {
   t: Strings;
-  lang: Lang;
   active: string;
   onNavigate: (id: string) => void;
-  onToggleLang: () => void;
 };
 
 function IndiaFlag() {
@@ -30,24 +28,10 @@ function IndiaFlag() {
   );
 }
 
-function VietnamFlag() {
-  return (
-    <svg viewBox="0 0 30 20" width={30} height={20} aria-hidden="true">
-      <rect width="30" height="20" fill="#da251d" />
-      <path
-        fill="#ffff00"
-        d="M15 5.3l1.38 3.16 3.42.29-2.59 2.23.78 3.34L15 12.55l-2.99 1.77.78-3.34-2.59-2.23 3.42-.29z"
-      />
-    </svg>
-  );
-}
-
 export function NavBar({
   t,
-  lang,
   active,
   onNavigate,
-  onToggleLang,
 }: NavBarProps) {
   const [open, setOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
@@ -169,15 +153,9 @@ export function NavBar({
             <Icon name="download" size={16} />
             <span>{t.downloadCv}</span>
           </a>
-          <button
-            className="nav-flag nav-magnet"
-            type="button"
-            onClick={onToggleLang}
-            aria-label={t.switchLanguage}
-            title={t.switchLanguage}
-          >
-            {lang === "vi" ? <VietnamFlag /> : <IndiaFlag />}
-          </button>
+          <span className="nav-flag" role="img" aria-label="India">
+            <IndiaFlag />
+          </span>
           <button
             className="nav-menu-btn"
             type="button"
@@ -223,17 +201,6 @@ export function NavBar({
                 {t[item.key]}
               </a>
             ))}
-            <button
-              className="mobile-lang"
-              type="button"
-              onClick={() => {
-                onToggleLang();
-                setOpen(false);
-              }}
-            >
-              {lang === "vi" ? <VietnamFlag /> : <IndiaFlag />}
-              <span>{lang === "vi" ? "Tiếng Việt" : "English"}</span>
-            </button>
             <a
               className="mobile-cv"
               href={cvUrl}

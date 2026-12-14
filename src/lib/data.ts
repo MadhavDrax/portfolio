@@ -161,8 +161,8 @@ export type ExperienceData = {
   company: string;
   type: string;
   period: string;
-  duration: string;
   location: string;
+  summary: string;
   bullets: string[];
 };
 
@@ -171,27 +171,17 @@ export const experiences: ExperienceData[] = [
     role: "Junior Software Engineer (Flutter)",
     company: "Trynocode",
     type: "Full-Time",
-    period: "Nov 2024 - Present",
-    duration: "1 year 2 months",
+    period: "November 2024 – Present",
     location: "India",
+    summary:
+      "Working on cross-platform mobile and web applications using Flutter and FlutterFlow. Responsible for developing responsive UI, custom widgets, reusable components, and integrating REST APIs and backend services.",
     bullets: [
-      "Build and maintain Flutter and FlutterFlow applications for Android and iOS.",
-      "Extend applications with custom widgets, actions and reusable Dart functions.",
-      "Integrate REST APIs, Firebase, Node.js backends, real-time communication and push notifications.",
-      "Integrate OpenAI APIs into production apps and optimize app performance.",
-      "Handle testing, bug fixing and releases to the Play Store and App Store.",
-    ],
-  },
-  {
-    role: "Web Developer Intern",
-    company: "Accept Studio",
-    type: "Internship",
-    period: "Jun 2024 - Aug 2024",
-    duration: "3 months",
-    location: "India",
-    bullets: [
-      "Developed responsive frontend interfaces for the 2047 Tiranga Mudra project.",
-      "Used HTML, CSS, JavaScript and Bootstrap to create mobile-friendly layouts.",
+      "Develop and maintain Android and iOS applications using Flutter, Dart, and FlutterFlow.",
+      "Build custom widgets, actions, and functions to extend application capabilities.",
+      "Integrate REST APIs, Firebase, Node.js, and real-time communication features.",
+      "Implement AI-powered features using OpenAI APIs.",
+      "Work on applications involving real-time chat, push notifications, booking systems, and inventory management.",
+      "Handle debugging, performance optimization, testing, and Play Store / App Store releases.",
     ],
   },
 ];

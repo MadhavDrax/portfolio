@@ -9,7 +9,7 @@ import { Reveal } from "@/components/Reveal";
 import { SectionTitle } from "@/components/SectionTitle";
 
 function ExperienceCard({ data }: { data: ExperienceData }) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
 
   return (
     <article className={`exp-card ${open ? "is-open" : ""}`}>
@@ -19,33 +19,30 @@ function ExperienceCard({ data }: { data: ExperienceData }) {
         onClick={() => setOpen((value) => !value)}
         aria-expanded={open}
       >
-        <span className="exp-title">
-          <span className="exp-role">{data.role}</span>
-          <span className="exp-company">@ {data.company}</span>
+        <span className="exp-head-main">
+          <span className="exp-title">
+            <span className="exp-role">{data.role}</span>
+            <span className="exp-company">@ {data.company}</span>
+          </span>
+          <span className="exp-meta">
+            <span>
+              <Icon name="clock" size={16} />
+              {data.period}
+            </span>
+            <span>
+              <Icon name="map-pin" size={16} />
+              {data.location}
+            </span>
+          </span>
         </span>
         <span className="exp-right">
           <span className="exp-type">{data.type}</span>
-          <span className="exp-chevron">
-            <Icon name="chevron-down" size={20} />
-          </span>
         </span>
       </button>
 
-      <div className="exp-meta">
-        <span>
-          <Icon name="clock" size={16} />
-          {data.period}
-        </span>
-        <span className="exp-dot" aria-hidden="true" />
-        <span className="exp-duration">{data.duration}</span>
-        <span>
-          <Icon name="map-pin" size={16} />
-          {data.location}
-        </span>
-      </div>
-
       <div className="exp-body" aria-hidden={!open}>
         <div>
+          <p className="exp-summary">{data.summary}</p>
           <ul>
             {data.bullets.map((bullet) => (
               <li key={bullet}>{bullet}</li>
